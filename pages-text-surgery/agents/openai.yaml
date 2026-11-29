@@ -1,0 +1,13 @@
+interface:
+  display_name: Pages Text Surgery
+  short_description: Inspect and cautiously edit Pages documents
+  default_prompt: Inspect and carefully edit an Apple Pages document.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
