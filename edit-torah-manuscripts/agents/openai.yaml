@@ -1,0 +1,14 @@
+interface:
+  display_name: Edit Torah Manuscripts
+  short_description: Proofread Hebrew Torah manuscripts
+  default_prompt: Edit my Hebrew Torah manuscript while preserving its learning and
+    sources.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
