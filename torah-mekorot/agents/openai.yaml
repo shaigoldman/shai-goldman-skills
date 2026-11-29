@@ -1,0 +1,13 @@
+interface:
+  display_name: Torah Mekorot
+  short_description: Find and verify Torah sources
+  default_prompt: Research Torah sources for my question and verify the original texts.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
