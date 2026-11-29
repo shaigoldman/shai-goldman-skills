@@ -1,9 +1,11 @@
 ---
 name: annotate-torah-sources
-description: Research, trace, verify, index, and annotate sources in Hebrew and Aramaic Torah manuscripts, shiur notes, summaries, and footnotes; compare a summary with full notes and primary sources, check exact citations and quotations, and prepare or revise RTL manuscripts and source indexes. Use for Torah topic research, finding mekorot, footnotes, source verification, and Rishonim/Acharonim textual comparison, including searches of Sefaria, AlHaTorah and Hebrew Wikisource.
+description: Research, trace, verify, index, and annotate sources in Hebrew and Aramaic Torah manuscripts, shiur notes, summaries, and footnotes; compare a summary with full notes and primary sources, check exact citations and quotations, and prepare or revise RTL manuscripts and source indexes. Use for annotating manuscripts and notes, adding or checking footnotes, creating source indexes, and comparing summaries with full notes and primary sources.
 ---
 
 # Annotate Torah sources
+
+First load the `torah-mekorot` skill and apply its source research and verification workflow before searching for or verifying sources; use this skill for the manuscript-specific annotation process. If that skill is unavailable, report the limitation and independently research and verify the sources.
 
 Treat the author's argument as an interpretive project, not a collection of search keywords. Preserve their learning, style and original manuscript. Carry authorized work through all entries, checking each occurrence in order. Never present a partial index as exhaustive.
 
@@ -15,4 +17,4 @@ Treat the author's argument as an interpretive project, not a collection of sear
 6. If requested, prepare a sequential source index and appendix containing complete relevant passages from the user's full notes and separately identified primary-source excerpts. For note suggestions, write copy-ready Hebrew and give exact locations. Maintain distinct, independently numbered occurrences and repeat references where appropriate. Correct mistakes transparently. If substantive edits were not requested, propose them rather than silently changing the author's argument.
 7. For DOCX/PDF deliverables use the environment's document/PDF workflows and inspect the latest rendered output, including every page where note layout, RTL alignment, numbering or line breaks change. Use true linked notes where appropriate. Verify references, numbering, unmatched entries and actual note content. Right alignment and RTL writing direction are separate; render before delivery and check both. Do not claim validation not performed.
 
-For finding Torah sources and API search recipes, consult [references/search.md](references/search.md). Consult [references/research.md](references/research.md) when reconciling textual or conceptual differences; [references/workflow.md](references/workflow.md) for extraction, ledger, and document QA; and [references/regressions.md](references/regressions.md) for failure patterns. Run scripts with `--help`; they print machine-readable JSON and never modify original inputs.
+Consult [references/research.md](references/research.md) when reconciling textual or conceptual differences; [references/workflow.md](references/workflow.md) for extraction, ledger, and document QA; and [references/regressions.md](references/regressions.md) for failure patterns. Run scripts with `--help`; they print machine-readable JSON and never modify original inputs.
