@@ -1,0 +1,12 @@
+interface:
+  display_name: GitHub Skill Development
+  short_description: Maintain skills in GitHub and Work
+  default_prompt: Develop my skill, save it to GitHub, install it in ChatGPT Work,
+    and verify both copies.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
