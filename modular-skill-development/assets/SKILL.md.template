@@ -1,0 +1,14 @@
+---
+name: $name
+description: $description
+---
+
+# $title
+
+<!-- Replace this starter with the actual workflow before using the skill. -->
+
+## Workflow
+
+1. Describe the task-specific steps, inputs, and expected outputs.
+2. Explain when to use any bundled scripts or references and their limits.
+3. Validate the result using checks appropriate to the task.

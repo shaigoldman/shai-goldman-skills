@@ -15,3 +15,5 @@ Apply the user's skill-building preferences alongside the applicable skill-creat
 6. Validate the skill with the applicable creation workflow and run its scripts. Exercise realistic tasks and inspect results; iterate until the skill works, without making scripts or assets merely to satisfy a checklist. Verify installation and requested delivery.
 
 For design choices and checks, consult [references/design.md](references/design.md). Run `python scripts/audit_skill.py PATH` for a quick structural and local Markdown-link audit; it is advisory, not a replacement for official validation or behavioral testing.
+
+For a new skill, `python scripts/init_skill.py my-skill --path PARENT --description "What it does and when to use it" --resources scripts,references,assets` uses [assets/SKILL.md.template](assets/SKILL.md.template) to create a starter directory without overwriting an existing one. `--resources` is optional; include only needed directories. Complete the starter workflow and follow the applicable skill creation, metadata, installation, and validation requirements before use.
