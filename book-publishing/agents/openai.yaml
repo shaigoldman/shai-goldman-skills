@@ -1,0 +1,4 @@
+interface:
+  display_name: "Book Publishing"
+  short_description: "Prepare and publish books with KDP"
+  default_prompt: "Help me prepare and publish my book, gathering the decisions you need at the start."
